@@ -42,4 +42,3 @@ self.addEventListener('fetch', e => {
     })
   );
 });
-
